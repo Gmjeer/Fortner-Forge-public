@@ -37,3 +37,9 @@ The public availability of this website and its Markdown/HTML does not mean that
 Watch this repository for verified milestones, documentation, and future testing opportunities. The software source and development releases are not available through this repository yet.
 
 **Can't Stop the Signal.**
+
+## Owner-approved distribution policy
+
+Fortner Forge is intended to be proprietary freeware: free for personal, educational and commercial use, without mandatory subscriptions or royalties on original user-created products. Users may sell their own creations and develop compatible external modules. Resale, unauthorized redistribution, rebranding and modification of proprietary Forge components are prohibited under the planned end-user license, subject to applicable law and third-party license rights. Original source and unpublished research remain private. No public binary release is authorized by this policy alone.
+
+Release gates: compile proprietary components; inspect packages for source, secrets and private data; audit exact dependency licenses and redistribution obligations; review patent-sensitive disclosures before publication; test clean Ubuntu x86-64 and Nobara installations; verify rollback and update integrity; sign releases and publish checksums; obtain owner approval and legal review of the final EULA. No mandatory online activation or intrusive DRM is planned. Compilation does not eliminate reverse engineering.
